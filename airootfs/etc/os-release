@@ -1,0 +1,7 @@
+NAME="FluxFlow"
+PRETTY_NAME="FluxFlow"
+ID="fluxflow"
+ID_LIKE="arch"
+BUILD_ID="2025.03.19"
+ANSI_COLOR="38;2;23;147;209"
+LOGO="fluxflow"
